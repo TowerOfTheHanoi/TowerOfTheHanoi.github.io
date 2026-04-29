@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-Hanoi's Tower-1.0";
 const contentToCache = [
-    "Build/5b0ed13a979c7d0528d06d310c63d5d9.loader.js",
+    "Build/cb01384c63f770335b69e95bd33859b9.loader.js",
     "Build/b80eb21ec7569fea74c125b55ac20d6c.framework.js.unityweb",
-    "Build/c1401b933ae7fa121cf7dc676262b874.data.unityweb",
-    "Build/968f82fdb3d068223a783ed679de8578.wasm.unityweb",
+    "Build/0ccbe12dd52700be8acbf5491b66c241.data.unityweb",
+    "Build/0eec8be22b9539f195ff6506c58d1f3f.wasm.unityweb",
     "TemplateData/style.css"
 
 ];
